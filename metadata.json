@@ -1,0 +1,6 @@
+{
+  "name": "Strikepoint",
+  "description": "A fast-paced 3D tactical shooter with double jump, sprint, wall-sliding, and 30 distinct weapons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
